@@ -1,0 +1,31 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - assets
+  preview:
+    port: 4200
+
+website:
+  title: "It's an asymmetric world - Jesus M. Castagnetto"
+  description: "Coredumps from my broken brain"
+  page-footer: "&copy; Jesus M. Castagnetto - License: [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)"
+  #site-url: "https://castagnetto.site/"
+  #back-to-top-navigation: true
+  navbar:
+    search: false
+
+format:
+  html:
+    link-external-icon: true
+    link-external-newwindow: true
+    theme:
+      - lux
+    toc: false
+    grid:
+      sidebar-width: 100px
+      body-width: 1400px
+      gutter-width: 1.0rem
+
+
+

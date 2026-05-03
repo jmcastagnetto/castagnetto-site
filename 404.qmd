@@ -1,0 +1,11 @@
+---
+title: "Page not found"
+---
+
+## Whoops, this page doesn't exist. Move along. (404 error)
+
+Go back [home](/index.html)
+
+![404 error](assets/404-southpark.jpg)
+
+
