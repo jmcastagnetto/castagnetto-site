@@ -1,0 +1,16 @@
+El Doctor en Química Jesús Martín Castagnetto, es un científico de datos,
+ingeniero de datos, químico computacional y desarrollador de software con
+experiencia en bioinformática, aprendizaje automático y computación
+distribuida. Es doctor en Química por la New York University y ha desempeñado
+funciones técnicas y de investigación en instituciones como la King Abdullah
+University of Science and Technology (KAUST, Arabia Saudita), el Scripps
+Research Institute (TSRI, USA), el San Diego Supercomputer Center (SDSC, USA),
+la Universidad de Lima (ULIMA, Peru) y la Universidad Peruana Cayetano Heredia
+(UPCH, Peru). Ha trabajado también en el Consejo Nacional de Ciencia,
+Tecnología e Innovación (CONCYTEC, Peru), el Organismo Nacional de Procesos
+Electorales (ONPE, Peru), y en proyectos internacionales multidisciplinarios
+con UPCH, University of Washington (UW, USA), y el Banco Mundial, entre
+otros. Su trabajo abarca la transformación digital, la computación de alto
+rendimiento y la toma de decisiones basada en datos, con contribuciones al
+software de código abierto y a la investigación científica en bioinformática
+estructural, informática biomédica y modelado computacional.

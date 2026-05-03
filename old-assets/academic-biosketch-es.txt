@@ -1,0 +1,25 @@
+Jesús M. Castagnetto es doctor en Química por la New York University (1997).
+Trabajó como investigador postdoctoral en Bioinformática Estructural en el
+Scripss Research Institute (1997-2003) y como experto en aplicaciones de
+procesamiento intensivo de datos en el San Diego Supercomputer Center
+(2003-2004). En Perú, en la Universidad Peruana Cayetano Heredia (UPCH), fue
+profesor de Química (2005-2011), jefe de I+D de Software y jefe de Bases de
+Datos y Aplicaciones Académicas en la Oficina Universitaria de Informática
+(2007-2015). Posteriormente, fue Jefe de TI del Consejo Nacional de Ciencias
+(CONCYTEC, 2015-2017), Asesor Técnico Superior de la Oficina Nacional Electoral
+(ONPE, 2017-2018) y Especialista en Innovación de la Oficina de TI de la
+Universidad de Lima (2019-2021). Tras una breve etapa en KAUST (Arabia Saudita,
+2022-2023) como Ingeniero de Datos de la Oficina de Operaciones e
+Investigación, actualmente trabaja (desde 2022) como consultor técnico del
+Proyecto INSIGHT en temas de integración, interoperabilidad, gobernanza,
+gestión y análisis de datos. También cuenta con experiencia en la creación,
+desarrollo y liderazgo de proyectos de código abierto, habiendo sido uno de los
+líderes del proyecto PEAR y coautor de "Professional PHP Programming" (1999),
+entre otros. Ha trabajado como consultor en diversos proyectos, incluyendo
+proyectos internacionales conjuntos, para el desarrollo de soluciones
+tecnológicas en el área de Informática y Análisis de la Salud. También colaboró
+​​con el gobierno peruano como parte de un grupo de profesionales que
+asesoraron sobre estrategias durante la fase inicial de la pandemia de COVID-19
+(2020-2021). Asimismo, ha participado en grupos de trabajo técnicos que
+desarrollaron normativas orientadas a lograr un gobierno digital más abierto en
+Perú.
