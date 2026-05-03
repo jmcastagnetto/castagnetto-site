@@ -28,6 +28,12 @@ about:
     - icon: github
       text: Github
       href: https://github.com/jmcastagnetto
+    - icon: cpu
+      text: Kaggle
+      href: https://www.kaggle.com/jmcastagnetto
+    - icon: twitter
+      text: Twitter (abandoned)
+      href: https://twitter.com/jmcastagnetto
 ---
 
 Data scientist, data engineer, software developer, and chemist with expertise in bioinformatics, computational chemistry, and Open Source development. Strong background in data analysis, machine learning, data visualization and distributed computing, with experience in academia, government, and industry. Proficient in cloud-based systems, scientific computing, and digital transformation and governance initiatives.  
