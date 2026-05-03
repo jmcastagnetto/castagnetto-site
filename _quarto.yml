@@ -10,7 +10,7 @@ website:
   title: "It's an asymmetric world - Jesus M. Castagnetto"
   description: "Coredumps from my broken brain"
   page-footer: "&copy; Jesus M. Castagnetto - License: [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)"
-  #site-url: "https://castagnetto.site/"
+  site-url: "https://castagnetto.site/"
   #back-to-top-navigation: true
   navbar:
     search: false
