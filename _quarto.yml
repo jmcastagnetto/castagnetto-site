@@ -11,6 +11,7 @@ website:
   description: "Coredumps from my broken brain"
   page-footer: "&copy; Jesus M. Castagnetto - License: [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)"
   site-url: "https://castagnetto.site/"
+  favicon: assets/favicon-32x32.png
   #back-to-top-navigation: true
   navbar:
     search: false
