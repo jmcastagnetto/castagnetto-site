@@ -218,11 +218,13 @@ Perú por más de una década.
 
 ## WORK EXPERIENCE  
 
+***Health and Data Interoperability Expert Consultant*** **World Bank Project on One Health implementation in Perú** *(2025-Present)*.
+
 ***Specialist Consultant, INSIGHT Project***
 **University of Washington & UPCH** *(2022–Present)*: Led regional trainings in EECA and South America on digital modernization and data interoperability efforts for health surveillance.  
 
 ***Data Engineer & Remote Consultant***
-**King Abdullah University of Science and Technology (KAUST), Saudi Arabia** *(2022–2023)*: Developed data processing pipelines and data quality control systems for KAUST’s Research Operations Office.  
+**King Abdullah University of Science and Technology (KAUST), Saudi Arabia** *(2022–2023)*: Developed data processing pipelines and data quality control systems for Research Operations Office at KAUST.  
 
 ***Innovation & Data Analyst***
 **Universidad de Lima** *(2019–2021)*: Analyzed emerging technologies and promoted digital transformation initiatives. Led business intelligence and data integration efforts.  
@@ -233,19 +235,25 @@ Provided strategic guidance on blockchain, distributed computing, and homomorphi
 
 ***Information Technology Office Head(a.i.)***
 **Information Technology Office Head(a.i.), Consejo Nacional de Ciencia, Tecnologı́a e Innovación Tecnológica (CONCYTEC), Lima, Perú**
-*(2015-2017)*
+*(2015-2017)*.
 
 ***Head(a.i.) of Databases and Applications***
 **University IT Office, Universidad Peruana Cayetano Heredia, Lima, Perú** 
-*(2009-2015)*
+*(2009-2015)*.
 
 ***Head of Software Research and Development***
 **University IT Office, Universidad Peruana Cayetano Heredia, Lima, Perú** 
-*(2009-2015)*
+*(2009-2015)*.
+
+***Director of Technology Transfer***, **ACT Technopark IDI, Lima, Perú** *(2009–2010)*. 
 
 ***Professor at the Departamento Académico de Quı́mica***
 **Facultad de Ciencias y Filosofı́a, Universidad Peruana Cayetano Heredia, Lima, Perú**
-*2005-2011*
+*(2005-2011)*.
+
+***Research Scientist (Chemistry, Bioinformatics and Biomedical Informatics)***, **Universidad Peruana Cayetano Heredia, Lima, Peru** *(2005 – 2015)*.
+
+***Technical Consultant on Biomedical Information Systems and Software Development***, **Proyecto VIGIA, a joint project of the Peruvian Ministry of Health and USAID, Lima, Peru** *(2005–2007)*.
 
 ***Programmer/Analyst III***
 **San Diego Supercomputer Center (SDSC), USA** *(2003–2004)*: Designed and implemented distributed computing solutions for large-scale bioinformatics and data analysis.  
