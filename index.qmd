@@ -218,10 +218,10 @@ Perú por más de una década.
 
 ## WORK EXPERIENCE  
 
-***Health and Data Interoperability Expert Consultant*** **World Bank Project on One Health implementation in Perú** *(2025-Present)*.
-
 ***Specialist Consultant, INSIGHT Project***
 **University of Washington & UPCH** *(2022–Present)*: Led regional trainings in EECA and South America on digital modernization and data interoperability efforts for health surveillance.  
+
+***Health and Data Interoperability Expert Consultant*** **World Bank Project on One Health implementation in Perú** *(2025-2026)*.
 
 ***Data Engineer & Remote Consultant***
 **King Abdullah University of Science and Technology (KAUST), Saudi Arabia** *(2022–2023)*: Developed data processing pipelines and data quality control systems for Research Operations Office at KAUST.  
